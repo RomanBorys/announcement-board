@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+.cards {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea,
+select,
+button {
+  padding: 10px;
+}
+
+button,
+.btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+.delete-btn {
+  background: crimson;
+}
+
+.error {
+  color: red;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.pagination a {
+  padding: 8px 12px;
+  background: white;
+  text-decoration: none;
+}
+
+.pagination .active {
+  background: #2563eb;
+  color: white;
+}
